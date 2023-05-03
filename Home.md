@@ -21,6 +21,11 @@ Nosso projeto consiste em utilizar o Apache Spark e o Streamlit para desenvolver
 ```
 
 
+## Instalação e Configuração do Ambiente
+
+A página de instalação e configuração do ambiente deve conter as instruções necessárias para configurar o ambiente de desenvolvimento com Apache Spark e Streamlit. Pode incluir informações sobre as versões necessárias do Python, Java e Spark, bem como comandos a serem executados para a instalação do Spark. Além disso, pode conter orientações sobre a configuração do Spark no ambiente, como variáveis de ambiente, opções de configuração, e outros detalhes importantes para o bom funcionamento do projeto.
+
+
 ## Instruções de Instalação e Configuração
 
 O Wiki pode conter instruções detalhadas sobre a instalação e configuração do Apache Spark e do Streamlit, permitindo que novos membros da equipe ou usuários possam configurar o ambiente de desenvolvimento sem dificuldades.
@@ -43,6 +48,17 @@ Pronto! Agora você pode executar o seu aplicativo utilizando o Streamlit e o Ap
 ## Guia de Uso
 
 O Wiki pode conter um guia de uso do projeto, descrevendo como utilizar as funcionalidades implementadas com o Apache Spark e o Streamlit. É importante fornecer exemplos de código e capturas de tela para ilustrar o uso das funcionalidades.
+
+A página de guia de uso deve conter informações detalhadas sobre como usar as funcionalidades do projeto. Pode incluir exemplos de código que demonstrem como utilizar o Apache Spark e o Streamlit para realizar as tarefas desejadas. Por exemplo, um exemplo de código para criar uma sessão do Spark em Python:
+
+```python
+from pyspark.sql import SparkSession
+
+spark = SparkSession.builder \
+    .appName("nome_da_aplicacao") \
+    .master("local") \
+    .getOrCreate()
+```
 
 Exemplo de guia de uso:
 
