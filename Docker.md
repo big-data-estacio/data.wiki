@@ -1,13 +1,6 @@
 <!-- Elemento com ID "topo" -->
 <div id="topo"></div>
 
-<style
-  type="text/css">
-h1 {color:red;}
-
-p {color:pink;}
-</style>
-
 <p align="center">
   <img alt="Docker logo" src="https://dkrn4sk0rn31v.cloudfront.net/uploads/2018/09/28135119/capa-docker.jpg">
 </p>
